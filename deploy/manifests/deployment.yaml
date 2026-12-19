@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: kasa-exporter
-          image: kasa-exporter:v0.3.1
+          image: kasa-exporter:v0.3.2
           imagePullPolicy: IfNotPresent
           resources:
             requests:
