@@ -4,7 +4,7 @@ SOURCE = "https://github.com/thelande/kasa_exporter"
 variable "GIT_SHA" {}
 
 variable "VERSION" {
-  default = "0.3.2"
+  default = "0.3.3"
 }
 
 group "default" {
